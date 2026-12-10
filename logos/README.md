@@ -17,3 +17,4 @@ Official Euclid-locked vector & raster logo suite for **GlitchClub** (`GLITCHCLU
 - `full-stack/` â€” Full `GLITCHCLUB.GG` (*Creative Stack*) and `GLITCHCLUB.DEV` (*Operations Stack*) lockups in Dark & Light modes (solid + transparent PNGs).
 - `full-no-subtitle/` â€” Full `GLITCHCLUB.GG` and `GLITCHCLUB.DEV` lockups without stack undertext in Dark & Light modes (solid + transparent PNGs).
 - `mark/` â€” Standalone V3 Euclidean streak & reticle star marks (Dark & Light solid + transparent PNGs & SVGs, plus detail zoom and construction blueprint).
+- `icons-pro/` — Studio centered-star squircle icons (`mono-dark`, `mono-light`, `spectrum-rim-dark`, `spectrum-rim-light`, `spectrum-star-dark`, `spectrum-star-light`) in `1024`–`16` px transparent PNGs.
